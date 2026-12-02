@@ -403,6 +403,103 @@ li + li {
   font-size: 0.98rem;
 }
 
+/* Tool — expanded event capture */
+
+.capture-block {
+  margin: 0 0 2rem;
+  padding: clamp(1.35rem, 3vw, 2rem);
+  background: var(--navy-900);
+  color: var(--white);
+  border-left: 3px solid var(--teal-400);
+}
+
+.capture-heading {
+  color: var(--white);
+  font-size: clamp(1.2rem, 2vw, 1.45rem);
+  margin-bottom: 0.55rem;
+  max-width: 36ch;
+}
+
+.capture-kicker {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--teal-400);
+  margin-bottom: 0.5rem;
+}
+
+.capture-note {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 1rem;
+  max-width: 68ch;
+  margin-bottom: 1.4rem;
+}
+
+.capture-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.capture-card {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.8rem;
+  background: var(--navy-800);
+  padding: 1.2rem;
+}
+
+.section-tool .capture-card {
+  background: var(--navy-800);
+}
+
+.capture-num {
+  font-family: var(--font-display);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--teal-400);
+  padding-top: 0.2rem;
+}
+
+.capture-label {
+  font-family: var(--font-display);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  line-height: 1.35;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.58);
+  margin-bottom: 0.35rem;
+}
+
+.capture-card h3 {
+  color: var(--white);
+  font-size: 1rem;
+  margin-bottom: 0.55rem;
+}
+
+.capture-card p {
+  color: rgba(255, 255, 255, 0.76);
+  font-size: 0.92rem;
+  line-height: 1.5;
+}
+
+.capture-card p:not(.capture-label) {
+  margin: 0 0 0.65rem;
+}
+
+.capture-card .capture-impact {
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 0;
+  padding-top: 0.65rem;
+  border-top: 1px solid rgba(46, 196, 198, 0.28);
+}
+
 .functions-block {
   padding-top: 0.5rem;
 }
@@ -803,6 +900,7 @@ li + li {
 @media (max-width: 900px) {
   .stat-row-two,
   .framework-grid,
+  .capture-grid,
   .role-list.compact,
   .partner-grid,
   .team-graphics-secondary,
@@ -847,5 +945,17 @@ li + li {
 
   .media-support {
     max-width: none;
+  }
+}
+
+@media (max-width: 620px) {
+  .capture-block {
+    margin-left: -0.35rem;
+    margin-right: -0.35rem;
+    padding: 1.2rem 1rem;
+  }
+
+  .capture-card {
+    padding: 1rem;
   }
 }

@@ -67,5 +67,5 @@ if (!reduceMotion) {
   targets.forEach((el) => observer.observe(el));
 }
 
-/* Demo video slot (#demo) stays hidden until /assets/clara-demo.mp4 is added
+/* Demo video slot (#demo) stays hidden until /assets/clara_demo_final.mp4 is added
    and the hidden attribute is removed in index.html. */

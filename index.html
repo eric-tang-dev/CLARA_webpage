@@ -120,9 +120,9 @@
           <h2>Looking beyond pass or fail</h2>
           <p class="section-lede">
             A completed step does not tell the whole story. Our annotation
-            framework asks clinical experts to consider whether a step was
+            framework asks clinical experts to score whether a step was
             correct, how well it was performed, and what circumstances affected
-            it.
+            it—then capture the events that explain those scores.
           </p>
 
           <div class="framework-grid">
@@ -135,9 +135,9 @@
               <p>How well was the step performed?</p>
             </article>
             <article class="framework-card">
-              <h3>Allowance</h3>
+              <h3>Allowance / Difficulty</h3>
               <p>
-                What external conditions affected the student’s performance?
+                What external conditions made the step easier or harder?
               </p>
             </article>
           </div>
@@ -195,32 +195,114 @@
               Open a nursing skill and select a student practice recording.
             </li>
             <li>
-              <strong>Review and mark procedural steps</strong>
-              Watch the video, move through each step, and mark events such as
-              sterile breaches or allowance periods.
+              <strong>Mark each step on the timeline</strong>
+              Identify when a procedural step begins and ends, then record how
+              the student completed it.
             </li>
             <li>
               <strong>Add ratings and explanations</strong>
-              Score correctness and performance, note why, and save the review.
+              Score correctness, performance, and allowance/difficulty, note
+              why, and add the event details that make the review useful.
             </li>
           </ol>
+
+          <div class="capture-block">
+            <p class="capture-kicker">More context for every review</p>
+            <h3 class="capture-heading">Recording what happened—not just a score</h3>
+            <p class="capture-note">
+              Correctness, performance, and allowance/difficulty remain the
+              core assessment. These newer annotation options give experts room
+              to document the evidence behind those ratings: what kind of step
+              was expected, what went wrong, what was omitted, and when outside
+              conditions affected the student.
+            </p>
+            <div class="capture-grid">
+              <article class="capture-card">
+                <span class="capture-num" aria-hidden="true">01</span>
+                <div>
+                  <p class="capture-label">Describe the expected action</p>
+                  <h3>Step type: Do, Say, or Do + Say</h3>
+                  <p>
+                    Some steps are physical actions, some require a verbal
+                    explanation or check, and some require both. Experts can
+                    label that expectation directly instead of treating every
+                    checklist item the same way.
+                  </p>
+                  <p class="capture-impact">
+                    This helps distinguish a student who performed the action
+                    from one who also communicated the required reasoning.
+                  </p>
+                </div>
+              </article>
+              <article class="capture-card">
+                <span class="capture-num" aria-hidden="true">02</span>
+                <div>
+                  <p class="capture-label">Locate a safety-critical event</p>
+                  <h3>Sterile breach</h3>
+                  <p>
+                    When sterility is compromised, an expert can mark the
+                    moment on the timeline and select the reason for the breach.
+                    The event stays connected to the surrounding procedural
+                    step rather than becoming a general note.
+                  </p>
+                  <p class="capture-impact">
+                    That timing provides clearer evidence for feedback and
+                    future model training.
+                  </p>
+                </div>
+              </article>
+              <article class="capture-card">
+                <span class="capture-num" aria-hidden="true">03</span>
+                <div>
+                  <p class="capture-label">Capture what never appeared</p>
+                  <h3>Missing step</h3>
+                  <p>
+                    Not every omission has a visible start and end time.
+                    Experts can identify a required checklist step that was not
+                    completed and record why it is being marked missing.
+                  </p>
+                  <p class="capture-impact">
+                    This keeps omissions visible in the assessment instead of
+                    forcing them into an unrelated timestamp.
+                  </p>
+                </div>
+              </article>
+              <article class="capture-card">
+                <span class="capture-num" aria-hidden="true">04</span>
+                <div>
+                  <p class="capture-label">Separate performance from conditions</p>
+                  <h3>Allowance period</h3>
+                  <p>
+                    Experts can mark a span of time when equipment, the
+                    environment, or another outside condition made the task
+                    easier or harder. The interval shows exactly where that
+                    context applied.
+                  </p>
+                  <p class="capture-impact">
+                    The added context supports a fairer allowance/difficulty
+                    rating without weakening the core scoring framework.
+                  </p>
+                </div>
+              </article>
+            </div>
+          </div>
 
           <figure class="media-block media-feature">
             <button
               type="button"
               class="enlarge"
               data-full="/assets/annotation-workspace.png"
-              data-caption="Review procedural steps, add ratings, and mark events on the video timeline."
+              data-caption="Review procedural steps, set step types, add ratings, and mark events on the video timeline."
               aria-label="Enlarge annotation workspace screenshot"
             >
               <img
                 src="/assets/annotation-workspace.png"
-                alt="Nursing Video Annotation System showing a clinical procedure video, recorded actions list with correctness and performance ratings, and a timeline"
+                alt="Nursing Video Annotation System showing a clinical procedure video, recorded actions list with ratings and step types, and a timeline"
               />
             </button>
             <figcaption>
-              Review procedural steps, add ratings, and mark events on the video
-              timeline. Click to enlarge.
+              Review procedural steps, set step types, add ratings, and mark
+              events on the video timeline. Click to enlarge.
             </figcaption>
           </figure>
 
@@ -247,7 +329,7 @@
             <p class="eyebrow">Tool demo</p>
             <h3>Walkthrough video</h3>
             <video controls playsinline>
-              <source src="/assets/clara-demo.mp4" type="video/mp4" />
+              <source src="/assets/clara_demo_final.mp4" type="video/mp4" />
             </video>
           </div>
         </div>
@@ -267,7 +349,8 @@
               </li>
               <li>
                 We built an annotation tool so clinical experts can review those
-                videos and record detailed assessments.
+                videos and record step types, ratings, sterile breaches, missing
+                steps, and allowance periods.
               </li>
               <li>
                 We trained models for procedural assessment and published
